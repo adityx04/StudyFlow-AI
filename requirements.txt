@@ -1,0 +1,9 @@
+streamlit>=1.39
+Django>=5.1,<6.0
+PyMuPDF>=1.24
+google-genai>=1.0
+langgraph>=0.2
+langchain-core>=0.3
+python-dotenv>=1.0
+pandas>=2.2
+plotly>=5.24

@@ -1,0 +1,14 @@
+.env
+data/*.db
+data/uploads/
+__pycache__/
+.streamlit/secrets.toml
+venv/
+.django-venv/
+*.pyc
+*.pyo
+.venv/
+db.sqlite3
+.DS_Store
+*.db
+*.sqlite3
